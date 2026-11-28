@@ -1782,6 +1782,110 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Spicy Fried Egg and Shrimp Salad (ยำไข่ดาวกุ้ง)",
+        "tags": [
+          "thai",
+          "yum",
+          "egg",
+          "shrimp",
+          "spicy",
+          "salad"
+        ],
+        "emoji": "🍳",
+        "note": "Thai spicy salad of crispy fried eggs and small shrimp tossed with shallot, tomato, and chili in a lime, fish sauce, and palm sugar dressing. Scaled down to 2 eggs with the dressing halved, plus 6 small shrimp.",
+        "servings": 1,
+        "prepTime": 10,
+        "cookTime": 10,
+        "ingredients": [
+          {
+            "name": "eggs",
+            "amount": 2,
+            "unit": "pcs"
+          },
+          {
+            "name": "small shrimp",
+            "amount": 6,
+            "unit": "pcs"
+          },
+          {
+            "name": "shallot, sliced",
+            "amount": 1,
+            "unit": "pcs"
+          },
+          {
+            "name": "tomato, cut into wedges",
+            "amount": 1,
+            "unit": "pcs"
+          },
+          {
+            "name": "chili, sliced",
+            "amount": 1,
+            "unit": "pcs"
+          },
+          {
+            "name": "cooking oil (for frying eggs)",
+            "amount": null,
+            "unit": null
+          },
+          {
+            "name": "fish sauce",
+            "amount": 1.5,
+            "unit": "tbsp"
+          },
+          {
+            "name": "palm sugar",
+            "amount": 0.75,
+            "unit": "tbsp"
+          },
+          {
+            "name": "lime juice",
+            "amount": 2,
+            "unit": "tbsp"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Make the dressing",
+            "steps": [
+              {
+                "text": "Combine fish sauce and palm sugar in a small pot and heat gently, stirring, until the palm sugar fully dissolves. Turn off the heat.",
+                "important": true
+              },
+              {
+                "text": "Stir in the lime juice after the heat is off, so it stays fresh and bright. Let the dressing cool slightly, then add the sliced chili.",
+                "important": true
+              }
+            ]
+          },
+          {
+            "title": "Cook the eggs and shrimp",
+            "steps": [
+              {
+                "text": "Heat plenty of oil in a pan and fry the eggs until the whites are golden and crispy at the edges. Drain and cut into pieces.",
+                "important": true
+              },
+              {
+                "text": "Blanch the shrimp in boiling water until just cooked through, then drain.",
+                "important": false
+              }
+            ]
+          },
+          {
+            "title": "Toss and serve",
+            "steps": [
+              {
+                "text": "Toss the shallot, tomato, and shrimp with the dressing.",
+                "important": false
+              },
+              {
+                "text": "Add the fried egg pieces last and gently toss so they stay crispy. Serve right away.",
+                "important": true
+              }
+            ]
+          }
+        ]
       }
     ]
   }
