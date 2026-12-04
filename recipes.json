@@ -1886,6 +1886,136 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Rich Creamy Tom Yum Goong (ต้มยำกุ้งน้ำข้น)",
+        "tags": [
+          "thai",
+          "soup",
+          "seafood",
+          "spicy",
+          "tom yum",
+          "creamy"
+        ],
+        "emoji": "🍤",
+        "note": "Rich creamy tom yum with shrimp. Stir-fry the shrimp heads first until the shrimp fat comes out, then add water and the tom yum herbs. Using more shrimp heads makes the soup richer, and tomato adds extra depth.",
+        "servings": 2,
+        "prepTime": 15,
+        "cookTime": 15,
+        "ingredients": [
+          {
+            "name": "shrimp and shrimp heads (more heads = richer soup)",
+            "amount": null,
+            "unit": null
+          },
+          {
+            "name": "water or stock",
+            "amount": 300,
+            "unit": "ml"
+          },
+          {
+            "name": "galangal",
+            "amount": 50,
+            "unit": "g"
+          },
+          {
+            "name": "lemongrass",
+            "amount": 20,
+            "unit": "g"
+          },
+          {
+            "name": "shallots",
+            "amount": 20,
+            "unit": "g"
+          },
+          {
+            "name": "kaffir lime leaves",
+            "amount": 5,
+            "unit": "pcs"
+          },
+          {
+            "name": "oyster or straw mushrooms",
+            "amount": 50,
+            "unit": "g"
+          },
+          {
+            "name": "tomato",
+            "amount": 30,
+            "unit": "g"
+          },
+          {
+            "name": "nam prik pao (Thai chili paste)",
+            "amount": 1,
+            "unit": "tbsp"
+          },
+          {
+            "name": "bird's eye chili (to taste)",
+            "amount": null,
+            "unit": null
+          },
+          {
+            "name": "MSG (ผงชูรส)",
+            "amount": 1,
+            "unit": "tsp"
+          },
+          {
+            "name": "sugar",
+            "amount": 0.5,
+            "unit": "tbsp"
+          },
+          {
+            "name": "fish sauce",
+            "amount": 1,
+            "unit": "tbsp"
+          },
+          {
+            "name": "evaporated milk",
+            "amount": 120,
+            "unit": "ml"
+          },
+          {
+            "name": "culantro (ผักชีใบเลื่อย)",
+            "amount": null,
+            "unit": null
+          },
+          {
+            "name": "lime juice",
+            "amount": 1.5,
+            "unit": "tbsp"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Build the broth",
+            "steps": [
+              {
+                "text": "Stir-fry the shrimp heads (if using) until the shrimp fat comes out.",
+                "important": true
+              },
+              {
+                "text": "Add 300 ml of water.",
+                "important": false
+              },
+              {
+                "text": "Add the tom yum herbs: galangal, lemongrass, shallots, kaffir lime leaves, mushrooms, tomato (it makes the soup richer), nam prik pao, and bird's eye chili.",
+                "important": false
+              }
+            ]
+          },
+          {
+            "title": "Season and finish",
+            "steps": [
+              {
+                "text": "Season with MSG, sugar, and fish sauce. Add the evaporated milk and the shrimp, and cook until the shrimp are just done.",
+                "important": false
+              },
+              {
+                "text": "Turn off the heat, then add the culantro and lime juice.",
+                "important": true
+              }
+            ]
+          }
+        ]
       }
     ]
   }
