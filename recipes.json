@@ -2016,6 +2016,146 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Thai Braised Pork Ribs (ซี่โครงหมูตุ๋น)",
+        "tags": [
+          "thai",
+          "pork",
+          "braised",
+          "ribs"
+        ],
+        "emoji": "🍖",
+        "note": "Pork ribs and soft bone braised in a spiced soy, oyster, and palm sugar broth. Everything goes into one pot with water and cooks until tender. Served with a garlic, chili, and vinegar dipping sauce.",
+        "servings": 6,
+        "prepTime": 15,
+        "cookTime": 90,
+        "ingredients": [
+          {
+            "name": "pork ribs and soft bone (cartilage)",
+            "amount": 750,
+            "unit": "g"
+          },
+          {
+            "name": "water",
+            "amount": 1000,
+            "unit": "ml"
+          },
+          {
+            "name": "cinnamon",
+            "amount": 10,
+            "unit": "g"
+          },
+          {
+            "name": "star anise",
+            "amount": 10,
+            "unit": "g"
+          },
+          {
+            "name": "black peppercorns",
+            "amount": 5,
+            "unit": "g"
+          },
+          {
+            "name": "white peppercorns",
+            "amount": 5,
+            "unit": "g"
+          },
+          {
+            "name": "cardamom pods",
+            "amount": 5,
+            "unit": "g"
+          },
+          {
+            "name": "coriander seeds",
+            "amount": 5,
+            "unit": "g"
+          },
+          {
+            "name": "salt",
+            "amount": 5,
+            "unit": "g"
+          },
+          {
+            "name": "garlic",
+            "amount": 25,
+            "unit": "g"
+          },
+          {
+            "name": "light soy sauce",
+            "amount": 2.5,
+            "unit": "tbsp"
+          },
+          {
+            "name": "seasoning sauce (green cap)",
+            "amount": 2.5,
+            "unit": "tbsp"
+          },
+          {
+            "name": "oyster sauce",
+            "amount": 2.5,
+            "unit": "tbsp"
+          },
+          {
+            "name": "palm sugar",
+            "amount": 125,
+            "unit": "g"
+          },
+          {
+            "name": "Thai garlic (for dipping sauce)",
+            "amount": 10,
+            "unit": "g"
+          },
+          {
+            "name": "red jinda chili (for dipping sauce)",
+            "amount": 10,
+            "unit": "g"
+          },
+          {
+            "name": "salt (for dipping sauce)",
+            "amount": 0.5,
+            "unit": "tsp"
+          },
+          {
+            "name": "sugar (for dipping sauce)",
+            "amount": 0.5,
+            "unit": "tbsp"
+          },
+          {
+            "name": "fermented soybean paste (เต้าเจี้ยว, for dipping sauce)",
+            "amount": 1.5,
+            "unit": "tbsp"
+          },
+          {
+            "name": "white vinegar (for dipping sauce)",
+            "amount": 2,
+            "unit": "tbsp"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Braise the pork",
+            "steps": [
+              {
+                "text": "Put everything into one pot: pork ribs and soft bone, water, all the spices, garlic, salt, light soy sauce, seasoning sauce, oyster sauce, and palm sugar.",
+                "important": false
+              },
+              {
+                "text": "Bring to a boil, then keep cooking for as long as you like, until the pork is as tender as you want it.",
+                "important": true
+              }
+            ]
+          },
+          {
+            "title": "Make the dipping sauce",
+            "steps": [
+              {
+                "text": "Chop or pound the Thai garlic and red jinda chili, then mix with the salt, sugar, fermented soybean paste, and white vinegar. Stir until the salt and sugar dissolve.",
+                "important": false
+              }
+            ]
+          }
+        ]
       }
     ]
   }
