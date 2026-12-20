@@ -2027,14 +2027,14 @@
         ],
         "emoji": "🍖",
         "note": "Pork ribs and soft bone braised in a spiced soy, oyster, and palm sugar broth. Everything goes into one pot with water and cooks until tender. Served with a garlic, chili, and vinegar dipping sauce.",
-        "servings": 6,
+        "servings": 4,
         "prepTime": 15,
-        "cookTime": 90,
+        "cookTime": 120,
         "ingredients": [
           {
             "name": "pork ribs and soft bone (cartilage)",
-            "amount": 750,
-            "unit": "g"
+            "amount": 1,
+            "unit": "kg"
           },
           {
             "name": "water",
